@@ -1,0 +1,3 @@
+In one manner that makes use of surgical procedure, the doctor will lessen the tissues that preserve the penis in its role so that it will make it to descend. Weights [Testovance](http://supplementarmy.com/testovance/) or stretching devices are used for a few months. This will result in a visually large penis. In dermal implants, fat cells from different additives of the frame are implanted into the penis. There are even inflatable implants for men suffering from entire impotence. A pump is placed within the groin. This pump may be managed to simulate an erection. 
+
+[http://supplementarmy.com/testovance/](http://supplementarmy.com/testovance/)
